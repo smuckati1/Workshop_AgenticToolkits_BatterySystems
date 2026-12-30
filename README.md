@@ -39,14 +39,16 @@ Please ensure you have installed and setup the following on your local machine
     - Required toolboxes: Simulink, Stateflow, Simscape, Simscape Battery
     - Optional toolboxes: Simulink Check, MATLAB Coder, Simulink Coder, Embedded Coder
 - MCP & Agentic Toolkits
+    - Use the [Agentic Toolkit Installer](https://github.com/matlab/agentic-toolkit-installer) to install the MATLAB MCP Server and both toolkits together. Follow the instructions in its GitHub repository, and select the skill groups listed below.
     - [MATLAB MCP Server](https://github.com/matlab/matlab-mcp-server)
     - MATLAB Agentic Toolkit
         - [Skill Groups](https://github.com/matlab/matlab-agentic-toolkit/tree/main/skills-catalog): `matlab-app-building`, `matlab-data-import-and-analysis`
     - Simulink Agentic Toolkit
         - [Tools](https://github.com/matlab/simulink-agentic-toolkit#mcp-tools): All MCP tools listed in the Simulink Agentic Toolkit
-        - [Skill Groups](https://github.com/matlab/simulink-agentic-toolkit/tree/main/skills-catalog): `model-based-design-core`, `simulink-simulation`, `verification-validation-and-test (Optional)`
+        - [Skill Groups](https://github.com/matlab/simulink-agentic-toolkit/tree/main/skills-catalog): `model-based-design-core`, `simulink-simulation`, `verification-validation-and-test` (Optional)
 - Agent
-    - Any MCP-compatible agent (Cursor, Claude, Codex, etc.)
+    - Agents supported by the installer: Claude Code, GitHub Copilot (CLI or VS Code), OpenAI Codex, and OpenCode. The installer configures these for you.
+    - Other MCP-compatible agents (Cursor, Devin, etc.): set these up manually by following the [manual installation instructions](https://github.com/smuckati1/matlab_agenticToolkits_manualInstall).
 
 
 ---
